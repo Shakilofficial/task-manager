@@ -7,8 +7,8 @@
   "author": "Md. Shakil Hossain <mrshakilhossain@outlook.com>",
   "license": "MIT",
   "scripts": {
-    "build": "tsc",
-    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "build": "node init && tsc",
+    "dev": "node init && ts-node-dev --respawn --transpile-only src/server.ts",
     "prettier": "npx prettier --ignore-path .prettierignore --check .",
     "prettier:fix": "npx prettier --ignore-path .prettierignore --write .",
     "deploy": "vercel --prod"
